@@ -264,9 +264,9 @@ img { display: block; }
 }
 .s-overlay.show { display: block; }
 
-
-   /* MAIN */
-
+/* ════════════════════════════════════════
+   MAIN
+════════════════════════════════════════ */
 .yt-main {
   margin-top: var(--yt-header-h);
   margin-left: var(--yt-sidebar-w);
@@ -276,9 +276,9 @@ img { display: block; }
 }
 .yt-main.sb-collapsed { margin-left: var(--yt-sidebar-sm); }
 
-
-   /* CHIPS */
-
+/* ════════════════════════════════════════
+   CHIPS
+════════════════════════════════════════ */
 .chips-strip {
   position: sticky;
   top: var(--yt-header-h);
@@ -311,8 +311,9 @@ img { display: block; }
   color: var(--yt-chip-active-text);
 }
 
-   /* API BANNER */
-
+/* ════════════════════════════════════════
+   API BANNER
+════════════════════════════════════════ */
 .api-banner {
   display: flex;
   align-items: center;
@@ -392,9 +393,9 @@ img { display: block; }
   font-size: 18px;
 }
 
-/*
+/* ════════════════════════════════════════
    VIDEO GRID
-*/
+════════════════════════════════════════ */
 .yt-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(294px, 1fr));
@@ -543,9 +544,9 @@ img { display: block; }
 }
 .load-more-btn:hover { background: var(--yt-border); }
 
-
-   /* WATCH PAGE */
-
+/* ════════════════════════════════════════
+   WATCH PAGE
+════════════════════════════════════════ */
 .watch-page {
   position: fixed;
   inset: 0;
@@ -772,8 +773,9 @@ img { display: block; }
   color: var(--yt-text2);
 }
 
-   /* THEME FAB */
-
+/* ════════════════════════════════════════
+   THEME FAB
+════════════════════════════════════════ */
 .theme-fab {
   position: fixed;
   bottom: 24px; right: 24px;
@@ -791,9 +793,9 @@ img { display: block; }
 }
 .theme-fab:hover { transform: scale(1.12); }
 
-
-   /* RESPONSIVE */
-
+/* ════════════════════════════════════════
+   RESPONSIVE — TABLET
+════════════════════════════════════════ */
 @media (max-width: 1200px) {
   .watch-secondary { width: 340px; }
   .rel-thumb { width: 140px; height: 78px; }
@@ -812,18 +814,221 @@ img { display: block; }
   .yt-main { margin-left: 0 !important; }
   .watch-layout {
     flex-direction: column;
-    padding: 12px 12px 12px 12px;
+    padding: 0 0 80px 0;
+    gap: 0;
   }
-  .watch-secondary { width: 100%; }
-  .watch-back { left: 8px; }
+  .watch-secondary { width: 100%; padding: 0 12px; }
+  .watch-back {
+    top: calc(var(--yt-header-h) + 8px);
+    left: 8px;
+    z-index: 320;
+  }
 }
+
+/* ════════════════════════════════════════
+   RESPONSIVE — MOBILE (≤640px)
+════════════════════════════════════════ */
 @media (max-width: 640px) {
-  .header-center { max-width: calc(100vw - 200px); }
-  .yt-grid { grid-template-columns: 1fr 1fr; padding: 10px 8px; gap: 12px 4px; }
-  .watch-btns { gap: 6px; }
-  .watch-pill { padding: 7px 10px; font-size: 13px; }
+
+  /* Header */
+  :root { --yt-header-h: 52px; }
+  .yt-header { padding: 0 8px; gap: 4px; }
+  .header-start { min-width: auto; gap: 8px; }
+  .yt-logo svg { width: 72px; }
+  .header-center { max-width: calc(100vw - 170px); }
+  .search-input-box { padding: 0 10px; }
+  .search-input-box input { font-size: 14px; }
+  .yt-search-btn { width: 46px; }
+  .header-end { gap: 4px; min-width: auto; }
+  .yt-icon-btn { width: 36px; height: 36px; }
+  .user-avatar { width: 28px; height: 28px; font-size: 12px; }
+
+  /* Chips */
+  .chips-strip { padding: 8px 10px; }
+  .yt-chip { padding: 5px 10px; font-size: 13px; }
+
+  /* API banner */
+  .api-banner { padding: 8px 12px; font-size: 12px; flex-wrap: wrap; gap: 6px; }
+  #open-apikey-modal { padding: 6px 12px; font-size: 13px; }
+
+  /* Grid — single column on mobile */
+  .yt-grid {
+    grid-template-columns: 1fr;
+    padding: 8px 0;
+    gap: 8px 0;
+  }
+  .yt-card { border-radius: 0; }
+  .card-thumb-wrap { border-radius: 0; }
+  .card-body { padding: 10px 12px 12px; }
+  .card-title { font-size: 14px; }
+  .card-ch-avatar { width: 32px; height: 32px; font-size: 12px; }
+
+  /* Watch page — full screen feel */
+  .watch-page { padding-top: var(--yt-header-h); }
+
+  .watch-back {
+    top: calc(var(--yt-header-h) + 6px);
+    left: 6px;
+    width: 34px; height: 34px;
+    background: rgba(0,0,0,.6);
+  }
+
+  .watch-layout { padding: 0 0 100px 0; }
+
+  /* Player — edge to edge */
+  .player-box {
+    border-radius: 0;
+    width: 100vw;
+  }
+
+  /* Watch info */
+  .watch-info { padding: 12px 12px 0; }
+
+  .watch-title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  /* Channel row — stack nicely */
+  .watch-channel-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--yt-border);
+    margin-bottom: 10px;
+  }
+
+  .watch-ch-left {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .watch-ch-avatar {
+    width: 36px; height: 36px;
+    font-size: 14px;
+  }
+
+  .watch-ch-name { font-size: 14px; font-weight: 600; }
+  .watch-ch-subs { font-size: 12px; margin-top: 1px; }
+
+  .subscribe-btn {
+    margin-left: auto;
+    padding: 8px 16px;
+    font-size: 13px;
+    border-radius: 18px;
+  }
+
+  /* Action buttons — horizontal scroll row */
+  .watch-btns {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .watch-btns::-webkit-scrollbar { display: none; }
+
+  .watch-pill {
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-height: 36px;
+  }
+
+  .like-btn { padding: 8px 14px; }
+  .watch-more { padding: 8px 10px; }
+
+  /* Description box */
+  .desc-box {
+    margin: 0 0 4px 0;
+    border-radius: 10px;
+    padding: 12px;
+  }
+  .desc-stats { font-size: 13px; }
+  .desc-text { font-size: 13px; max-height: 56px; }
+  .desc-toggle { font-size: 13px; }
+
+  /* Related / Up next */
+  .watch-secondary { padding: 0; }
+  .related-heading {
+    font-size: 15px;
+    padding: 12px 12px 8px;
+    border-top: 1px solid var(--yt-border);
+    margin-bottom: 0;
+  }
+
+  /* Related cards — horizontal thumb layout */
+  .rel-card {
+    padding: 6px 12px;
+    border-radius: 0;
+    gap: 10px;
+    margin-bottom: 0;
+    border-bottom: none;
+  }
+  .rel-card:active { background: var(--yt-bg3); }
+
+  .rel-thumb {
+    width: 160px;
+    height: 90px;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  .rel-info { padding-top: 0; }
+  .rel-title {
+    font-size: 13px;
+    -webkit-line-clamp: 2;
+    margin-bottom: 4px;
+  }
+  .rel-channel, .rel-views { font-size: 12px; }
+
+  /* Theme FAB — reposition so it doesn't cover content */
+  .theme-fab {
+    bottom: 16px;
+    right: 16px;
+    width: 40px; height: 40px;
+  }
+
+  /* API key modal */
+  .apikey-modal { padding: 20px 16px; }
+  .apikey-modal h2 { font-size: 16px; }
 }
-@media (max-width: 420px) {
-  .yt-grid { grid-template-columns: 1fr; }
-  .watch-title { font-size: 16px; }
+
+/* ════════════════════════════════════════
+   RESPONSIVE — SMALL MOBILE (≤400px)
+════════════════════════════════════════ */
+@media (max-width: 400px) {
+  .yt-logo svg { width: 60px; }
+  .header-center { max-width: calc(100vw - 150px); }
+  .rel-thumb { width: 130px; height: 73px; }
+  .watch-title { font-size: 14px; }
+  .watch-pill { padding: 7px 11px; font-size: 12px; }
+}
+
+/* ════════════════════════════════════════
+   TOUCH IMPROVEMENTS
+════════════════════════════════════════ */
+@media (hover: none) {
+  /* Remove hover states on touch devices */
+  .yt-card:hover { transform: none; }
+  .yt-card:hover .card-thumb-wrap img { transform: none; }
+  .card-hover-play { display: none; }
+
+  /* Bigger tap targets */
+  .s-item { min-height: 44px; }
+  .yt-chip { min-height: 34px; }
+  .watch-pill { min-height: 36px; }
+  .subscribe-btn { min-height: 36px; }
+
+  /* Active states instead of hover */
+  .yt-card:active .card-thumb-wrap { opacity: .85; }
+  .rel-card:active { background: var(--yt-bg3); }
+  .s-item:active { background: var(--yt-bg3); }
 }
