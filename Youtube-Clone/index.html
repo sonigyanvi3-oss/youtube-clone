@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YouTube</title>
+  <link rel="icon" href="https://www.youtube.com/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER  -->
+<header class="yt-header" id="yt-header">
+  <div class="header-start">
+    <button class="yt-icon-btn" id="sidebar-toggle" aria-label="Menu">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M21,6H3V5h18V6z M21,11H3v1h18V11z M21,17H3v1h18V17z" fill="currentColor"/></svg>
+    </button>
+    <a class="yt-logo" href="#" id="home-link">
+      <!-- YouTube SVG logo -->
+      <svg viewBox="0 0 131 30" width="92" height="20" focusable="false" aria-label="YouTube">
+        <g>
+          <path d="M27.973 3.58A3.099 3.099 0 0 0 25.8 1.396C23.758.8 14.917.8 14.917.8s-8.842 0-10.883.596A3.1 3.1 0 0 0 1.86 3.58 32.8 32.8 0 0 0 1.27 10a32.8 32.8 0 0 0 .59 6.42 3.1 3.1 0 0 0 2.174 2.184C6.076 19.2 14.917 19.2 14.917 19.2s8.841 0 10.883-.596a3.099 3.099 0 0 0 2.173-2.184 32.8 32.8 0 0 0 .59-6.42 32.8 32.8 0 0 0-.59-6.42z" fill="#FF0000"/>
+          <path d="M12.082 13.662l7.27-3.662-7.27-3.662v7.324z" fill="#FFFFFF"/>
+          <path d="M40.518 3.705c-.61-2.29-2.41-4.09-4.7-4.7C32.1-2 20 0 20 0s-12.1-.002-15.818.004C2.11.61.31 2.41-.3 4.7-.902 8.418-.9 16 0 16s-.602 7.582 0 11.3c.61 2.29 2.41 4.09 4.7 4.7C8.418 32.902 20 32.9 20 32.9s12.1.002 15.818-.003c2.29-.61 4.09-2.41 4.7-4.7.602-3.718.6-11.3.6-11.3s.002-7.582-.6-11.192z" fill="none"/>
+        </g>
+        <text x="38" y="22" font-family="Roboto,Arial,sans-serif" font-size="22" font-weight="700" fill="currentColor" letter-spacing="-0.5">YouTube</text>
+      </svg>
+    </a>
+  </div>
+
+  <div class="header-center">
+    <div class="yt-searchbar">
+      <div class="search-input-box">
+        <input id="search-input" type="text" placeholder="Search" autocomplete="off" />
+        <button class="search-x-btn" id="search-x" style="display:none" aria-label="Clear">
+          <svg height="24" viewBox="0 0 24 24" width="24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <button class="yt-search-btn" id="search-btn" aria-label="Search">
+        <svg height="24" viewBox="0 0 24 24" width="24"><path d="M20.87 20.17l-5.59-5.59C16.35 13.35 17 11.75 17 10c0-3.87-3.13-7-7-7s-7 3.13-7 7 3.13 7 7 7c1.75 0 3.35-.65 4.58-1.71l5.59 5.59.7-.71zM10 16c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <button class="yt-icon-btn" aria-label="Voice search">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M12 1a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0V5a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v6a2 2 0 0 0 4 0V5a2 2 0 0 0-2-2zm6.5 7H20a8 8 0 0 1-16 0h1.5a6.5 6.5 0 0 0 13 0zM11 22v-2.06A8.01 8.01 0 0 1 4 12h1.5a6.5 6.5 0 0 0 13 0H20a8.01 8.01 0 0 1-7 7.94V22h-2z" fill="currentColor"/></svg>
+    </button>
+  </div>
+
+  <div class="header-end">
+    <button class="yt-icon-btn" aria-label="Create a video or post">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M14 13h-3v3H9v-3H6v-2h3V8h2v3h3v2zm3-7H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-4l-2-2H9L7 6z" fill="currentColor"/></svg>
+    </button>
+    <button class="yt-icon-btn pos-rel" aria-label="Notifications">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z" fill="currentColor"/></svg>
+      <span class="notif-dot">9+</span>
+    </button>
+    <button class="avatar-btn" id="avatar-btn">
+      <span class="user-avatar">Y</span>
+    </button>
+  </div>
+</header>
+
+
+<!--SIDEBAR -->
+<aside class="yt-sidebar" id="yt-sidebar">
+  <nav>
+    <a href="#" class="s-item active" data-q="trending">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M4 10v11h6v-6h4v6h6V10l-8-7-8 7z" fill="currentColor"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#" class="s-item" data-q="shorts viral">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M17.77 10.32l-1.2-.5L18 9.06c1.84-.96 2.53-3.23 1.56-5.06s-3.23-2.53-5.06-1.56L6 6.94c-1.29.68-2.07 2.01-2 3.44.07 1.43.93 2.67 2.22 3.25l1.2.5L6 14.94c-1.84.96-2.53 3.23-1.56 5.06.97 1.83 3.22 2.53 5.06 1.56l8.5-4.5c1.29-.68 2.07-2.01 2-3.44-.07-1.43-.93-2.67-2.23-3.3zM10 14.45v-5l5 2.5-5 2.5z" fill="currentColor"/></svg>
+      <span>Shorts</span>
+    </a>
+    <a href="#" class="s-item" data-q="subscriptions latest">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M10 18h4v-2h-4v2zM3 6v2h18V6H3zm3 7h12v-2H6v2z" fill="currentColor"/></svg>
+      <span>Subscriptions</span>
+    </a>
+    <div class="s-divider"></div>
+    <div class="s-section-title">You ›</div>
+    <a href="#" class="s-item" data-q="playlist best">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 12.5v-9l6 4.5-6 4.5z" fill="currentColor"/></svg>
+      <span>Library</span>
+    </a>
+    <a href="#" class="s-item" data-q="top viewed 2024">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M13 3a9 9 0 1 0 .001 18.001A9 9 0 0 0 13 3zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7zm.5-11H12v6l5.25 3.15.75-1.23-4.5-2.67V8z" fill="currentColor"/></svg>
+      <span>History</span>
+    </a>
+    <div class="s-divider"></div>
+    <div class="s-section-title">Explore</div>
+    <a href="#" class="s-item" data-q="trending 2024">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M17.53 11.2c-.23-.3-.5-.56-.76-.82-.65-.6-1.4-1.03-2.03-1.66-1.46-1.49-1.78-3.87-.68-5.68-.99.23-1.89.79-2.63 1.45-2.56 2.27-3.63 5.9-2.41 9.16.04.1.08.2.08.33 0 .22-.15.42-.35.5-.22.1-.46.04-.64-.12a.75.75 0 0 1-.17-.21c-1.08-1.46-1.26-3.48-.52-5.1C7.4 11 6.57 12.88 6.5 14.7c-.07.7-.07 1.4.09 2.1.14.75.42 1.5.8 2.16 1.02 1.71 2.77 2.9 4.7 3.12 2.06.23 4.26-.17 5.76-1.67 1.66-1.67 2.2-4.1 1.36-6.28l-.12-.28c-.28-.72-.78-1.37-1.56-1.65zm-4.7 8.3c-.82.21-1.68-.04-2.32-.56-.55-.46-.84-1.13-.76-1.82.08-.65.47-1.19.97-1.6.5-.4 1.1-.64 1.6-1.07.28-.23.54-.5.72-.82.16.52.23 1.07.18 1.62-.03.61-.25 1.19-.53 1.72-.07.12-.13.25-.12.4.01.17.12.31.28.36.19.07.38 0 .51-.14.1-.09.18-.2.26-.3a4.47 4.47 0 0 0 .87-2.19c.1-.84-.06-1.71-.41-2.47 1.18 1.1 1.74 2.86 1.27 4.42-.23.77-.74 1.46-1.52 1.85z" fill="currentColor"/></svg>
+      <span>Trending</span>
+    </a>
+    <a href="#" class="s-item" data-q="music official video">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" fill="currentColor"/></svg>
+      <span>Music</span>
+    </a>
+    <a href="#" class="s-item" data-q="gaming highlights gameplay">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5S14.67 12 15.5 12s1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4-3c-.83 0-1.5-.67-1.5-1.5S18.67 9 19.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" fill="currentColor"/></svg>
+      <span>Gaming</span>
+    </a>
+    <a href="#" class="s-item" data-q="news breaking">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12zM6 10h12v2H6zm0 4h8v2H6z" fill="currentColor"/></svg>
+      <span>News</span>
+    </a>
+    <a href="#" class="s-item" data-q="sports cricket football">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" fill="currentColor"/></svg>
+      <span>Sports</span>
+    </a>
+    <a href="#" class="s-item" data-q="education tutorial learn">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M12 3L1 9l4 2.18V15c0 3.31 3.13 6 7 6s7-2.69 7-6v-3.82L20 9l-8-6zm4 9.98l-4 2.18-4-2.18V13l4 2 4-2v-.02z" fill="currentColor"/></svg>
+      <span>Learning</span>
+    </a>
+    <div class="s-divider"></div>
+    <a href="#" class="s-item" data-q="settings">
+      <svg height="24" viewBox="0 0 24 24" width="24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" fill="currentColor"/></svg>
+      <span>Settings</span>
+    </a>
+  </nav>
+</aside>
+<div class="s-overlay" id="s-overlay"></div>
+
+
+<!-- MAIN  -->
+<main class="yt-main" id="yt-main">
+
+  <!-- Chips -->
+  <div class="chips-strip" id="chips-strip">
+    <div class="chips-inner">
+      <button class="yt-chip active" data-q="trending">All</button>
+      <button class="yt-chip" data-q="music official video">Music</button>
+      <button class="yt-chip" data-q="gaming highlights">Gaming</button>
+      <button class="yt-chip" data-q="live streaming">Live</button>
+      <button class="yt-chip" data-q="cooking recipe food">Cooking</button>
+      <button class="yt-chip" data-q="science technology">Science &amp; Tech</button>
+      <button class="yt-chip" data-q="travel vlog">Travel</button>
+      <button class="yt-chip" data-q="cricket highlights india">Cricket</button>
+      <button class="yt-chip" data-q="bollywood songs new">Bollywood</button>
+      <button class="yt-chip" data-q="comedy funny moments">Comedy</button>
+      <button class="yt-chip" data-q="education tutorial">Education</button>
+      <button class="yt-chip" data-q="fitness workout">Fitness</button>
+      <button class="yt-chip" data-q="breaking news">News</button>
+      <button class="yt-chip" data-q="anime episode">Anime</button>
+      <button class="yt-chip" data-q="cars automobile review">Cars</button>
+    </div>
+  </div>
+
+  <!-- API key banner -->
+  <div id="api-banner" class="api-banner">
+    <svg height="18" viewBox="0 0 24 24" width="18"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" fill="currentColor"/></svg>
+    <span>Add your <strong>YouTube Data API v3</strong> key to load real videos</span>
+    <button id="open-apikey-modal">Enter API Key</button>
+  </div>
+
+  <!-- API Key Modal -->
+  <div class="apikey-modal-wrap" id="apikey-modal-wrap" style="display:none">
+    <div class="apikey-modal">
+      <button class="apikey-close" id="apikey-close">✕</button>
+      <h2>YouTube Data API Key</h2>
+      <p>Get a free key at <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a><br/>Enable <em>YouTube Data API v3</em></p>
+      <input id="apikey-field" type="text" placeholder="AIzaSy..." autocomplete="off" />
+      <div class="apikey-row">
+        <button id="apikey-cancel-btn">Cancel</button>
+        <button id="apikey-save-btn" class="apikey-primary">Save &amp; Load Videos</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grid -->
+  <div class="yt-grid" id="yt-grid"></div>
+
+  <!-- Load more -->
+  <div id="load-more-area" style="display:none;text-align:center;padding:24px 0">
+    <button class="load-more-btn" id="load-more-btn">Load more</button>
+  </div>
+
+</main>
+
+
+<!--  WATCH PAGE  -->
+<div class="watch-page" id="watch-page" style="display:none">
+  <button class="watch-back" id="watch-back">
+    <svg height="24" viewBox="0 0 24 24" width="24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" fill="currentColor"/></svg>
+  </button>
+  <div class="watch-layout">
+    <!-- Player + info -->
+    <div class="watch-primary">
+      <div class="player-box" id="player-box">
+        <div id="yt-iframe-player"></div>
+      </div>
+
+      <div class="watch-info">
+        <h1 id="watch-title" class="watch-title"></h1>
+
+        <div class="watch-channel-row">
+          <div class="watch-ch-left">
+            <div class="watch-ch-avatar" id="watch-ch-avatar"></div>
+            <div class="watch-ch-text">
+              <span class="watch-ch-name" id="watch-ch-name"></span>
+              <span class="watch-ch-subs" id="watch-ch-subs"></span>
+            </div>
+            <button class="subscribe-btn" id="subscribe-btn">Subscribe</button>
+          </div>
+          <div class="watch-btns">
+            <button class="watch-pill like-btn" id="like-btn">
+              <svg height="20" viewBox="0 0 24 24" width="20"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-1.91l-.01-.01L23 10z" fill="currentColor"/></svg>
+              <span id="like-count">Like</span>
+              <span class="pill-divider">|</span>
+              <svg height="20" viewBox="0 0 24 24" width="20" style="transform:scaleY(-1)"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-1.91l-.01-.01L23 10z" fill="currentColor"/></svg>
+            </button>
+            <button class="watch-pill" id="share-btn">
+              <svg height="20" viewBox="0 0 24 24" width="20"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z" fill="currentColor"/></svg>
+              Share
+            </button>
+            <button class="watch-pill">
+              <svg height="20" viewBox="0 0 24 24" width="20"><path d="M22 13h-4v4h-2v-4h-4v-2h4V7h2v4h4v2zm-8-6H2v1h12V7zM2 12h8v-1H2v1zm0 4h8v-1H2v1z" fill="currentColor"/></svg>
+              Save
+            </button>
+            <button class="watch-pill watch-more">
+              <svg height="20" viewBox="0 0 24 24" width="20"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" fill="currentColor"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="desc-box" id="desc-box">
+          <div class="desc-stats" id="desc-stats"></div>
+          <div class="desc-text" id="desc-text"></div>
+          <button class="desc-toggle" id="desc-toggle">Show more</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related -->
+    <div class="watch-secondary" id="watch-secondary">
+      <h3 class="related-heading">Up next</h3>
+      <div id="related-list"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Theme toggle FAB -->
+<button class="theme-fab" id="theme-fab" title="Toggle theme">
+  <svg id="fab-moon" height="20" viewBox="0 0 24 24" width="20"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z" fill="currentColor"/></svg>
+  <svg id="fab-sun" height="20" viewBox="0 0 24 24" width="20" style="display:none"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0 .39-.39.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z" fill="currentColor"/></svg>
+</button>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="main.js"></script>
+</body>
+</html>
